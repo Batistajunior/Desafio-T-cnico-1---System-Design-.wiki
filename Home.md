@@ -1,0 +1,5 @@
+Welcome to the Desafio-T-cnico-1---System-Design- wiki!
+
+-> Primeiro a arquitetura proposta utiliza plataformas de streaming de dados, armazenamento distribuído, processamento de dados em tempo real, automação de marketing e versionamento de dados para permitir a ingestão, processamento e distribuição de dados de vendas diárias, utilizando técnicas de ML para descobrir quais são os possíveis produtos que alguém vai comprar no futuro e distribuindo campanhas de marketing personalizadas através do canal mais adequado para cada consumidor e a plataforma que iria escolher era azure databricks sendo necessario o apache kafka para suportar grandes volumes de dados o armazenamento o DBFS para fazer o armazenamento dos dois arquivos de vendas.
+-> E para fazer o processamento deve ser executado diariamente com os dados do dia anterior e o resultado deve estar pronto o mais cedo possível (performance) no jupyter eu usaria ou modelo de regressão linear ou o random forest.
+-> E sobre as campanhas usaria o Salesforce Marketing Cloud para fazer a distruibição de campanha de marketing e por fim o versionamento que seria pelo git.
